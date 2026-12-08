@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "Dọc Miền Đất Nước — Bản Đồ Phượt Đa Tầng",
+  "short_name": "Dọc Miền Đất Nước",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#146338",
+  "description": "Bản đồ phượt 3D đa tầng Việt Nam: 29 cung đường tuyển chọn, địa hình 3D, radar săn mây 3 ngày, cảnh báo bình xăng, chia tiền Xế–Ôm và chia sẻ QR.",
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
